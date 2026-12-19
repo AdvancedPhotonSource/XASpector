@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling>=1.25"]
+build-backend = "hatchling.build"
+
+[project]
+name = "xaspector"
+version = "1.0.0"
+description = "XANES and EXAFS of crystal sites from frozen foundation-potential features, a radial distribution function and scattering paths"
+license = {file = "LICENSE.txt"}
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Xiangyu Yin" }, { name = "Nina Andrejevic" }, { name = "Juanjuan Huang" }, { name = "Shelly Kelly" },
+           { name = "Mathew Cherukara" }]
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "pandas>=2.0",
+    "scikit-learn>=1.4",
+    "matplotlib>=3.8",
+    "pymatgen>=2025.4.24",
+    "ase>=3.23",
+    "torch>=2.5",
+]
+
+[project.optional-dependencies]
+# Each potential needs its own environment: MACE pins e3nn 0.4.4, SevenNet needs e3nn 0.5 or later, and fairchem
+# (UMA) pins a newer torch.
+sevennet = ["sevenn==0.13.0", "matscipy==1.2.0"]
+mace = ["mace-torch==0.3.16", "torch==2.5.1"]
+uma = ["fairchem-core==2.23.0"]
+test = ["pytest>=8"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/xaspector"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,104 @@
+[workspace]
+name = "xaspector"
+channels = ["conda-forge"]
+platforms = ["linux-64"]
+
+[dependencies]
+python = "3.11.*"
+pip = "*"
+numpy = "2.*"
+scipy = "*"
+pandas = "*"
+scikit-learn = "1.9.*"
+matplotlib = "*"
+pymatgen = "==2025.4.24"
+ase = "==3.29.0"
+pyyaml = "*"
+pytest = "*"
+librsvg = "*"  # rsvg-convert, for the Fig. 1 diagram
+
+[pypi-dependencies]
+xaspector = { path = ".", editable = true }
+
+[feature.cpu.pypi-dependencies]
+torch = { version = "==2.9.1", index = "https://download.pytorch.org/whl/cpu" }
+
+[feature.gpu.pypi-dependencies]
+torch = { version = "==2.9.1", index = "https://download.pytorch.org/whl/cu128" }
+
+[feature.gpu.system-requirements]
+cuda = "12"
+
+[feature.sevennet.pypi-dependencies]
+sevenn = "==0.13.0"
+matscipy = "==1.2.0"
+
+[feature.mace]
+# MACE-MPA-0 as the paper ran it: mace-torch 0.3.16 with e3nn 0.4.4, which needs torch below 2.6 (PyTorch's own
+# 2.5.1 build with CUDA 12.1, which also runs on a CPU). SevenNet needs e3nn 0.5 or later, so the two live apart.
+channels = ["pytorch", "nvidia", "conda-forge"]
+
+[feature.mace.dependencies]
+pytorch = { version = "==2.5.1", channel = "pytorch" }
+pytorch-cuda = { version = "12.1.*", channel = "pytorch" }
+
+[feature.mace.pypi-dependencies]
+mace-torch = "==0.3.16"
+
+[feature.uma.dependencies]
+# UMA-s 1.1 as the paper ran it: fairchem-core 2.23.0 (with torch 2.13) on Python 3.12, its own environment.
+python = "3.12.*"
+pip = "*"
+setuptools = "80.*"
+numpy = "2.4.*"
+scipy = "1.18.*"
+scikit-learn = "1.9.*"
+pandas = "*"
+matplotlib = "*"
+pymatgen = "==2026.9.24"
+ase = "==3.29.0"
+pytest = "*"
+
+[feature.uma.pypi-dependencies]
+xaspector = { path = ".", editable = true }
+fairchem-core = "==2.23.0"
+torch = "==2.13.0"
+e3nn = "==0.6.0"
+
+[feature.uma.system-requirements]
+cuda = "12"
+
+[feature.graph.dependencies]
+networkx = "*"
+python-lmdb = "*"
+tqdm = "*"
+
+[feature.graph.pypi-dependencies]
+# The from-scratch network's own stack (AI-EXAFS env.yaml): torch 2.9.1, PyTorch Geometric 2.8.0.post1.
+torch = { version = "==2.9.1", index = "https://download.pytorch.org/whl/cu128" }
+torch-geometric = "==2.8.0.post1"
+lightning = "==2.6.5"
+
+[feature.graph.system-requirements]
+cuda = "12"
+
+[feature.larch.dependencies]
+# Measured EXAFS reduction (Larch pre-edge and background removal), its own environment.
+python = "3.12.*"
+numpy = "*"
+scipy = "*"
+xraylarch = "==2026.3.1"
+xraydb = "*"
+
+[environments]
+default = { features = ["cpu", "sevennet"] }
+gpu = { features = ["gpu", "sevennet"] }
+mace = { features = ["mace"] }
+uma = { features = ["uma"], no-default-feature = true }
+graph = { features = ["graph"] }
+larch = { features = ["larch"], no-default-feature = true }
+
+[tasks]
+test = "pytest -q tests"
+paper = "python paper/reproduce.py"
+fetch-omnixas = "python pipeline/fetch_omnixas.py"

@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 510.2 211.0"
+     width="510.2pt" height="211.0pt" font-family="Lato, 'Liberation Sans', sans-serif">
+<!-- Fig. 1, drawn by fig1_paths.py, which fills in the data fragments.
+     Hematite's Fe site with one double-scattering path; three input rows (features, RDF, paths) gathered by one brace,
+     one line to a fork that feeds both MLPs (every input goes to both regions); each MLP's spectrum on its row, with a
+     grey line under the title naming the inputs of the prediction shown.
+     GRID (pt): rows at top 10, 76, 142 (pitch 66): title baseline top+7 (17, 83, 149), plot top+13 to top+47
+     (23-57, 89-123, 155-189; centres 40, 106, 172), tick labels baseline 65.6, 131.6, 197.6.
+     Columns: site centre (80, 106), 8.4 pt/A; inputs x 178-310; brace x 316-326; fork x 350;
+     MLPs x 368-388 centred on rows 1 and 3; spectra x 405-495 on rows 1 and 3. -->
+  <defs>
+    <marker id="ah" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto">
+      <path d="M 0,1 L 9,5 L 0,9 Z" fill="#7A8190"/>
+    </marker>
+    <clipPath id="clipx"><rect x="405" y="19" width="90" height="40"/></clipPath>
+    <clipPath id="clipe"><rect x="405" y="153" width="90" height="38"/></clipPath>
+  </defs>
+  <rect x="0" y="0" width="510.2" height="211" fill="#ffffff"/>
+
+  <!-- the site -->
+  <g>
+@@CLUSTER@@
+  </g>
+  <!-- the photon: a wave all the way to its arrowhead, which ends on the absorber -->
+  <g transform="translate(15,41) rotate(45) scale(0.7)" color="#7A8190">
+    <path d="M 0,0 Q 5.8,-8 11.6,0 T 23.2,0 T 34.8,0 T 46.4,0 T 58,0 T 69.6,0 T 81.2,0 T 92.8,0 T 104.4,0 T 116,0" fill="none" stroke="#ffffff" stroke-width="2.4"/>
+    <path d="M 0,0 Q 5.8,-8 11.6,0 T 23.2,0 T 34.8,0 T 46.4,0 T 58,0 T 69.6,0 T 81.2,0 T 92.8,0 T 104.4,0 T 116,0" fill="none" stroke="currentColor" stroke-width="0.9"/>
+    <path d="M 125,0 L 115,-3.0 L 115,3.0 Z" fill="currentColor" stroke="#ffffff" stroke-width="0.5"/>
+  </g>
+  <text x="4" y="37" font-size="7" font-style="italic" fill="#7A8190">hν</text>
+  <text x="80" y="197.6" text-anchor="middle" font-size="7" fill="#1F2937">α-Fe<tspan baseline-shift="sub" font-size="5">2</tspan>O<tspan baseline-shift="sub" font-size="5">3</tspan>, Fe K edge</text>
+  <!-- the render's key: the absorber, the other Fe, O (palette.ELEMENT_ROLE) -->
+  <g font-size="6" fill="#374151">
+    <circle cx="39" cy="204" r="2.3" fill="#6465E9"/><text x="43.5" y="206.1">absorbing Fe</text>
+    <circle cx="92" cy="204" r="2.3" fill="#AAAAF3"/><text x="96.5" y="206.1">Fe</text>
+    <circle cx="115" cy="204" r="2.3" fill="#CDD2DA"/><text x="119.5" y="206.1">O</text>
+  </g>
+
+  <!-- one arrow leaves the site and splits to the three inputs -->
+  <path d="M 156.5,106 L 162,106 M 162,40 L 162,172" stroke="#7A8190" stroke-width="0.8" fill="none"/>
+  <path d="M 162,40 L 172,40" stroke="#7A8190" stroke-width="0.8" fill="none" marker-end="url(#ah)"/>
+  <path d="M 162,106 L 172,106" stroke="#7A8190" stroke-width="0.8" fill="none" marker-end="url(#ah)"/>
+  <path d="M 162,172 L 172,172" stroke="#7A8190" stroke-width="0.8" fill="none" marker-end="url(#ah)"/>
+
+  <!-- row 1: frozen features, the absorber's own and the mean of each shell (schematic) -->
+  <text x="178" y="17" font-size="7.5" font-weight="bold" fill="#1F2937">Frozen foundation potential</text>
+  @@FEATURES@@
+
+  <!-- row 2: the radial distribution function in its four weightings -->
+  <text x="178" y="83" font-size="7.5" font-weight="bold" fill="#1F2937">Radial distribution function</text>
+  @@CHANNEL_STACK@@
+  @@CHANNEL_AXIS@@
+
+  <!-- row 3: the scattering paths through two neighbours, summed by kind on the EXAFS k grid -->
+  <text x="178" y="149" font-size="7.5" font-weight="bold" fill="#1F2937">Scattering paths</text>
+  @@PATH_STRIP@@
+  @@PATH_AXIS@@
+
+  <!-- the three inputs gathered by one brace, its tip at the middle row, one line to the fork at x 350 and both MLPs -->
+  <path d="M 316,23 Q 321,23 321,28 L 321,101 Q 321,106 326,106 Q 321,106 321,111 L 321,184 Q 321,189 316,189" fill="none" stroke="#7A8190" stroke-width="0.8" stroke-linejoin="round"/>
+  <path d="M 326,106 L 350,106 M 350,40 L 350,172" stroke="#7A8190" stroke-width="0.8" fill="none"/>
+  <path d="M 350,40 L 363,40" stroke="#7A8190" stroke-width="0.8" fill="none" marker-end="url(#ah)"/>
+  <path d="M 350,172 L 363,172" stroke="#7A8190" stroke-width="0.8" fill="none" marker-end="url(#ah)"/>
+  @@MLPS@@
+  <text x="378" y="104" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#1F2937">Trained</text>
+  <text x="378" y="113" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#1F2937">MLPs</text>
+  <path d="M 392,40 L 401,40" stroke="#7A8190" stroke-width="0.8" fill="none" marker-end="url(#ah)"/>
+  <path d="M 392,172 L 401,172" stroke="#7A8190" stroke-width="0.8" fill="none" marker-end="url(#ah)"/>
+
+  <!-- spectra, on rows 1 and 3 -->
+  <text x="450" y="17" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#1F2937">XANES</text>
+  <text x="450" y="23" text-anchor="middle" font-size="5.6" fill="#7A8190">features + RDF</text>
+  <g clip-path="url(#clipx)">
+    <path d="@@XANES_FEFF@@" fill="none" stroke="#1F2937" stroke-width="1.1"/>
+    <path d="@@XANES_PRED@@" fill="none" stroke="#6465E9" stroke-width="0.9"/>
+  </g>
+  @@XANES_AXIS@@
+  <text x="450" y="149" text-anchor="middle" font-size="7.5" font-weight="bold" fill="#1F2937">EXAFS</text>
+  <text x="450" y="155" text-anchor="middle" font-size="5.6" fill="#7A8190">features + RDF + paths</text>
+  <g clip-path="url(#clipe)">
+    <path d="@@EXAFS_ZERO@@" fill="none" stroke="#DDE1E6" stroke-width="0.5"/>
+    <path d="@@EXAFS_FEFF@@" fill="none" stroke="#1F2937" stroke-width="1.0"/>
+    <path d="@@EXAFS_PRED@@" fill="none" stroke="#6465E9" stroke-width="0.8"/>
+  </g>
+  @@EXAFS_AXIS@@
+  <!-- legend, stacked at the right of the middle row -->
+  <path d="M 428,100.5 L 436,100.5" stroke="#1F2937" stroke-width="1.0"/><text x="438.5" y="103" font-size="6.2" fill="#374151">simulation</text>
+  <path d="M 428,111.5 L 436,111.5" stroke="#6465E9" stroke-width="1.0"/><text x="438.5" y="114" font-size="6.2" fill="#374151">predicted</text>
+</svg>

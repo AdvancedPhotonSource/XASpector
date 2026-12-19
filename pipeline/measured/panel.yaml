@@ -1,0 +1,113 @@
+# The measured standards: one record of the XAFS database of the NIMS Materials Data Repository per compound
+# (doi:10.48505/nims.1447) and the Materials Project structure assigned to it (space group at symprec 0.1).
+# Chosen (Oct 2026) by fixed rules from the database's metadata, before any spectrum was downloaded: per compound
+# one record (SPring-8 BL14B2, then Si(111), then transmission, then the earliest); ordered compounds with a
+# Materials Project entry at the known room-temperature phase (hydrates: the lowest-energy entry); alloys, solid
+# solutions, disordered and approximate specimens, and specimens of uncertain phase left out.
+# The records are NIMS's and the structures Materials Project's; both are fetched, not redistributed.
+source:
+  collection_doi: https://doi.org/10.48505/nims.1447
+  archive_url: https://mdr.nims.go.jp/datasets/{record_id}.zip
+  structure_endpoint: https://optimade.materialsproject.org/v1/structures
+  structure_spacegroup_symprec: 0.1
+  absorber_site_symprec: 0.01
+edge_ev: {Ti: 4966.0, Cu: 8979.0, Fe: 7112.0, Co: 7709.0, Ni: 8333.0}
+compounds:
+  - {element: Ti, compound: "Titanium", formula: Ti, family: metal, record_id: adaaabb3-af80-42f9-97c1-023a4fad8ee0, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-46, spacegroup: 194}
+  - {element: Ti, compound: "Titanium(III) oxide", formula: O3Ti2, family: oxide, record_id: 93ce1e0e-52ab-44dd-b468-6425565fbc5c, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-458, spacegroup: 167}
+  - {element: Ti, compound: "Titanium oxide, Ti4O7", formula: O7Ti4, family: oxide, record_id: ff12e816-510f-4249-a7fa-9f7d03f96958, instrument: BL5S1_XAFS, measured: "2022-09-16", mp_id: mp-12205, spacegroup: 2}
+  - {element: Ti, compound: "Titanium(IV) dioxide (Anatase)", formula: O2Ti, family: oxide, record_id: 186b1e64-891e-4a93-9ff8-95d3c5e9a2eb, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-390, spacegroup: 141}
+  - {element: Ti, compound: "Titanium(IV) dioxide (Brookite)", formula: O2Ti, family: oxide, record_id: db7e7cdb-bd43-4edf-9a91-db39515f4c95, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-1840, spacegroup: 61}
+  - {element: Ti, compound: "Titanium(IV) dioxide (Rutile)", formula: O2Ti, family: oxide, record_id: d0a58e2e-0981-4f88-8699-66e24e91d023, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-2657, spacegroup: 136}
+  - {element: Ti, compound: "Barium titanate", formula: BaO3Ti, family: titanate, record_id: 773b300c-8f4d-4ebb-945c-258fb13bde4f, instrument: BL14B2_XAFS, measured: "2019-11-29", mp_id: mp-5986, spacegroup: 99}
+  - {element: Ti, compound: "Calcium titanate", formula: CaO3Ti, family: titanate, record_id: c502c7e1-33c0-4822-9c3d-7f2ceebd61db, instrument: BL14B2_XAFS, measured: "2019-11-15", mp_id: mp-4019, spacegroup: 62}
+  - {element: Ti, compound: "Strontium titanate", formula: O3SrTi, family: titanate, record_id: 64d59939-5cab-45be-9245-9078d155d07e, instrument: Unspecified, measured: "2010-06-04", mp_id: mp-5229, spacegroup: 221}
+  - {element: Ti, compound: "Lead(II) titanate", formula: O3PbTi, family: titanate, record_id: bd25daf5-3103-4c83-bc6a-86b335aa262d, instrument: BL14B2_XAFS, measured: "2021-02-09", mp_id: mp-20459, spacegroup: 99}
+  - {element: Ti, compound: "Magnesium titanate", formula: MgO3Ti, family: titanate, record_id: ffabb1a5-ea89-4071-96a8-d5f5f4608c40, instrument: BL14B2_XAFS, measured: "2019-11-15", mp_id: mp-3771, spacegroup: 148}
+  - {element: Ti, compound: "Lithium titanate", formula: Li2O3Ti, family: titanate, record_id: 0aaf76f7-9403-4d24-a779-0a18ebec8166, instrument: BL14B2_XAFS, measured: "2019-11-15", mp_id: mp-2931, spacegroup: 15}
+  - {element: Ti, compound: "Na2Ti3O7", formula: Na2O7Ti3, family: titanate, record_id: 180ff15f-18ff-458a-bc57-3fa3ee7a9b7e, instrument: BL14B2_XAFS, measured: "2019-11-15", mp_id: mp-3488, spacegroup: 11}
+  - {element: Ti, compound: "Lanthanum titanate", formula: La2O7Ti2, family: titanate, record_id: 930a6f30-c1ee-4f1c-a58b-6eb9cd683232, instrument: BL14B2_XAFS, measured: "2018-05-31", mp_id: mp-559768, spacegroup: 4}
+  - {element: Ti, compound: "K2Ti4O9", formula: K2O9Ti4, family: titanate, record_id: 9af6ae82-409c-473e-bc94-0e47ca9bd7ce, instrument: BL14B2_XAFS, measured: "2019-11-15", mp_id: mp-1194282, spacegroup: 12}
+  - {element: Ti, compound: "Titanium boride", formula: B2Ti, family: boride, record_id: 4f23dd07-9e49-45de-a71f-d7dcf1942864, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-1145, spacegroup: 191}
+  - {element: Ti, compound: "Titanium carbide", formula: CTi, family: carbide, record_id: 636d245e-5e1d-4c9e-bc05-eb690136ca73, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-631, spacegroup: 225}
+  - {element: Ti, compound: "Titanium hydride", formula: H2Ti, family: hydride, record_id: 4bcf3932-29e2-4332-a71e-2da5d3b47ba2, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-24726, spacegroup: 139}
+  - {element: Ti, compound: "Titanium nitride", formula: NTi, family: nitride, record_id: 6172c741-3c7c-404e-ab56-3099d61d209f, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-492, spacegroup: 225}
+  - {element: Ti, compound: "Titanium selenide", formula: Se2Ti, family: chalcogenide, record_id: c6e40bae-c38c-4128-820e-c8a9d23cff5b, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-2194, spacegroup: 164}
+  - {element: Ti, compound: "Titanium silicide", formula: Si2Ti, family: silicide, record_id: 84963768-ac41-4767-9bd9-3216bf8f8a78, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-2582, spacegroup: 70}
+  - {element: Ti, compound: "Titanium(IV) sulfide", formula: S2Ti, family: chalcogenide, record_id: 82571ca2-34d8-4edf-9edc-6a62d613eaf1, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-2156, spacegroup: 164}
+  - {element: Fe, compound: "Iron", formula: Fe, family: metal, record_id: 87e0e1f2-f351-49a3-834f-1d359913177f, instrument: BL14B2_XAFS, measured: "2012-06-20", mp_id: mp-13, spacegroup: 229}
+  - {element: Fe, compound: "Barium iron oxide, barium ferrite", formula: BaFe12O19, family: oxide, record_id: 64897ba0-601e-4552-b7f8-34e58a7d9170, instrument: BL14B2_XAFS, measured: "2019-11-29", mp_id: mp-554293, spacegroup: 194}
+  - {element: Fe, compound: "Calcium ferrite", formula: Ca2Fe2O5, family: oxide, record_id: 8ef61440-f48f-4fb1-8a16-36abc9cb68f9, instrument: BL14B2_XAFS, measured: "2020-02-19", mp_id: mp-22113, spacegroup: 62}
+  - {element: Fe, compound: "Iron(II,III) oxide (Magnetite)", formula: Fe3O4, family: oxide, record_id: ce7b5079-9465-4020-b550-0911d3a72ea0, instrument: BL14B2_XAFS, measured: "2019-07-12", mp_id: mp-19306, spacegroup: 227}
+  - {element: Fe, compound: "Iron(III) oxide (haematite)", formula: Fe2O3, family: oxide, record_id: 0788788c-7072-4d4a-bfc1-4b499e93fad3, instrument: BL14B2_XAFS, measured: "2013-06-05", mp_id: mp-19770, spacegroup: 167}
+  - {element: Fe, compound: "Lanthanum-iron oxide", formula: FeLaO3, family: oxide, record_id: 41483a98-849e-4e7e-bf94-ba76cb4376a6, instrument: BL14B2_XAFS, measured: "2018-05-31", mp_id: mp-22590, spacegroup: 62}
+  - {element: Fe, compound: "Zinc ferrite", formula: Fe2O4Zn, family: oxide, record_id: 23d56976-6347-47b6-a46b-50be2543103a, instrument: BL14B2_XAFS, measured: "2019-11-29", mp_id: mp-19313, spacegroup: 227}
+  - {element: Fe, compound: "Iron(II) titanium oxide", formula: FeO3Ti, family: titanate, record_id: a97593ef-d72a-454e-8229-da443ee46038, instrument: BL14B2_XAFS, measured: "2012-06-20", mp_id: mp-19417, spacegroup: 148}
+  - {element: Fe, compound: "Gamma iron(III) oxyhydroxide", formula: FeHO2, family: hydroxide, record_id: 67cb376e-cb18-49d7-9784-fcd10029ad56, instrument: BL-9C_XAFS, measured: "2019-02-15", mp_id: mp-696580, spacegroup: 63}
+  - {element: Fe, compound: "Iron(III) oxyhydroxide", formula: FeHO2, family: hydroxide, record_id: d3b0b177-1bf0-4cc7-87d8-22a649b82473, instrument: BL14B2_XAFS, measured: "2013-06-05", mp_id: mp-605437, spacegroup: 62}
+  - {element: Fe, compound: "Iron tungstate", formula: FeO4W, family: oxysalt, record_id: cbc0593f-18e9-4bc1-8f1f-e3997dc568e3, instrument: BL14B2_XAFS, measured: "2013-06-05", mp_id: mp-19421, spacegroup: 13}
+  - {element: Fe, compound: "Iron(II) sulfate, anhydrous", formula: FeO4S, family: oxysalt, record_id: f5ca4327-d3fc-4d2d-b713-105277fa7d30, instrument: BL14B2_XAFS, measured: "2014-12-09", mp_id: mp-19112, spacegroup: 63}
+  - {element: Fe, compound: "Lithium iron(II) phosphate", formula: FeLiO4P, family: oxysalt, record_id: 1af5fe08-c693-4633-88b8-5472f8cd532a, instrument: BL14B2_XAFS, measured: "2019-11-29", mp_id: mp-19017, spacegroup: 62}
+  - {element: Fe, compound: "Iron(II) chloride, anhydrous", formula: Cl2Fe, family: halide, record_id: 76ff4fd0-c001-4a07-bc7d-fdc7021abb94, instrument: BL14B2_XAFS, measured: "2014-12-09", mp_id: mp-23229, spacegroup: 166}
+  - {element: Fe, compound: "Iron(III) bromide, anhydrous", formula: Br3Fe, family: halide, record_id: 61dc743c-a683-4f63-a83b-f673657cf33f, instrument: BL14B2_XAFS, measured: "2014-12-09", mp_id: mp-23232, spacegroup: 148}
+  - {element: Fe, compound: "Iron(III) chloride, anhydrous", formula: Cl3Fe, family: halide, record_id: b3bacc49-26b6-4876-9c45-51812f70b52c, instrument: BL14B2_XAFS, measured: "2014-12-09", mp_id: mp-23204, spacegroup: 148}
+  - {element: Fe, compound: "Iron(II) chloride tetraihydrate", formula: Cl2FeH8O4, family: hydrate, record_id: 315ae3b3-d8ab-4e17-9ef5-9fa81c6b0284, instrument: BL14B2_XAFS, measured: "2014-12-09", mp_id: mp-733521, spacegroup: 14}
+  - {element: Fe, compound: "Iron(II) o-phosphate octahydrate", formula: Fe3H16O16P2, family: hydrate, record_id: aabc02fc-dd10-482a-b1a0-1bd4e7ff361c, instrument: BL14B2_XAFS, measured: "2014-12-09", mp_id: mp-742859, spacegroup: 12}
+  - {element: Fe, compound: "Iron(II) sulfate heptahydrate", formula: FeH14O11S, family: hydrate, record_id: 879273a2-5bc0-4cf2-8d6a-a989c25f13db, instrument: BL14B2_XAFS, measured: "2013-06-05", mp_id: mp-1198559, spacegroup: 14}
+  - {element: Fe, compound: "Iron(III) nitrate nonahydrate", formula: FeH18N3O18, family: hydrate, record_id: ad8e38f5-1018-45c6-98f1-b29babac3011, instrument: BL14B2_XAFS, measured: "2014-12-09", mp_id: mp-24776, spacegroup: 14}
+  - {element: Fe, compound: "Iron boride", formula: BFe, family: boride, record_id: f8b408a6-fea1-48b9-8d56-e82aa62094b9, instrument: BL14B2_XAFS, measured: "2012-11-17", mp_id: mp-20787, spacegroup: 62}
+  - {element: Fe, compound: "Iron nitride", formula: Fe4N, family: nitride, record_id: 0f692476-2231-4269-9af5-7b2997e5f520, instrument: BL14B2_XAFS, measured: "2012-11-17", mp_id: mp-535, spacegroup: 221}
+  - {element: Fe, compound: "Triiron nitride", formula: Fe3N, family: nitride, record_id: fefa9094-0d1f-4f59-82b5-1352ec8e1471, instrument: BL14B2_XAFS, measured: "2012-11-17", mp_id: mp-1804, spacegroup: 182}
+  - {element: Fe, compound: "Iron phosphide", formula: Fe3P, family: phosphide, record_id: 674597d8-055c-4112-8ddb-d19cfb019e3c, instrument: BL14B2_XAFS, measured: "2013-06-05", mp_id: mp-18708, spacegroup: 82}
+  - {element: Fe, compound: "Iron disulfide", formula: FeS2, family: chalcogenide, record_id: bfee91eb-c9cf-48dd-97fd-e54ffc90c46d, instrument: BL14B2_XAFS, measured: "2013-06-05", mp_id: mp-226, spacegroup: 205}
+  - {element: Co, compound: "Cobalt", formula: Co, family: metal, record_id: da505d21-c6af-435b-a19c-137014ff530d, instrument: BL14B2_XAFS, measured: "2012-11-17", mp_id: mp-54, spacegroup: 194}
+  - {element: Co, compound: "Cobalt(II) oxide", formula: CoO, family: oxide, record_id: d9d36a46-29d4-47d4-bb69-4f6222904eaa, instrument: BL14B2_XAFS, measured: "2012-11-17", mp_id: mp-19079, spacegroup: 225}
+  - {element: Co, compound: "Cobalt(II,III) oxide", formula: Co3O4, family: oxide, record_id: b01b4f7a-a384-4ff0-bafb-3b1af3a09be5, instrument: BL14B2_XAFS, measured: "2012-11-17", mp_id: mp-18748, spacegroup: 227}
+  - {element: Co, compound: "Lanthanum cobalt(III) oxide", formula: CoLaO3, family: oxide, record_id: acb4c9df-b00d-4dbd-ac3e-7f74eae616bf, instrument: Unspecified, measured: "2011-11-07", mp_id: mp-19051, spacegroup: 167}
+  - {element: Co, compound: "Lithium cobalt oxide", formula: CoLiO2, family: oxide, record_id: 269ba1fc-9ba6-4a2e-bd2d-a4ef108f7f1b, instrument: BL14B2_XAFS, measured: "2019-11-29", mp_id: mp-22526, spacegroup: 166}
+  - {element: Co, compound: "Cobalt titanate", formula: CoO3Ti, family: titanate, record_id: 765474b8-315b-4bc3-9c3b-3e62b8c466eb, instrument: BL14B2_XAFS, measured: "2012-11-17", mp_id: mp-19424, spacegroup: 148}
+  - {element: Co, compound: "Cobalt(II) hydroxide", formula: CoH2O2, family: hydroxide, record_id: 88c0a03e-316d-404c-bdf7-348e94478339, instrument: BL14B2_XAFS, measured: "2013-06-05", mp_id: mp-24105, spacegroup: 164}
+  - {element: Co, compound: "Cobalt(III) oxyhydroxide", formula: CoHO2, family: hydroxide, record_id: c99cf628-016a-4f21-965d-a642da03b04b, instrument: BL14B2_XAFS, measured: "2013-06-05", mp_id: mp-27913, spacegroup: 166}
+  - {element: Co, compound: "Cobalt tungstate", formula: CoO4W, family: oxysalt, record_id: 4d7a3958-5944-4153-a168-40c7fe1ea504, instrument: BL14B2_XAFS, measured: "2012-11-17", mp_id: mp-19092, spacegroup: 13}
+  - {element: Co, compound: "Lithium cobalt phosphate", formula: CoLiO4P, family: oxysalt, record_id: 02ae6fcf-8fd4-4b81-a71a-dd7d62f47b18, instrument: BL14B2_XAFS, measured: "2019-11-29", mp_id: mp-18915, spacegroup: 62}
+  - {element: Co, compound: "Cobalt(II) bromaide, anhydrous", formula: Br2Co, family: halide, record_id: d6028495-6e56-4ea1-8664-f7d1448a2b0f, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-30033, spacegroup: 164}
+  - {element: Co, compound: "Cobalt(II) chloraide, anhydrous", formula: Cl2Co, family: halide, record_id: fa987ff8-38af-4f39-8689-27f2233ce9be, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-23240, spacegroup: 166}
+  - {element: Co, compound: "Cobalt(II) phosphate octahydrate", formula: Co3H16O16P2, family: hydrate, record_id: 74316b15-760e-4b1f-b1b8-deb7ca04cb5f, instrument: BL14B2_XAFS, measured: "2013-06-05", mp_id: mp-1202701, spacegroup: 12}
+  - {element: Co, compound: "Cobalt phosphide", formula: Co2P, family: phosphide, record_id: e4074ebf-5c8a-4d8c-88b3-0abf6d7c3f99, instrument: BL14B2_XAFS, measured: "2012-11-17", mp_id: mp-22204, spacegroup: 62}
+  - {element: Co, compound: "Cobalt monoantimonide", formula: CoSb, family: antimonide, record_id: e7135a9d-11c9-4aca-b469-c241380a7a1e, instrument: BL14B2_XAFS, measured: "2019-11-29", mp_id: mp-2644, spacegroup: 194}
+  - {element: Co, compound: "Cobalt disulfide", formula: CoS2, family: chalcogenide, record_id: 40d0585f-195a-4a79-9e76-e7a08cd210e1, instrument: BL14B2_XAFS, measured: "2020-06-04", mp_id: mp-2070, spacegroup: 205}
+  - {element: Co, compound: "Octacarbonyldicobalt", formula: C4CoO4, family: carbonyl, record_id: 6a4e5541-df9b-4f50-aac2-a5ad94b1e8f2, instrument: BL-12C_XAFS, measured: "2019-03-04", mp_id: mp-608469, spacegroup: 11}
+  - {element: Ni, compound: "Nickel", formula: Ni, family: metal, record_id: 68e74211-d22c-4089-a4a3-91088c214eb9, instrument: BL14B2_XAFS, measured: "2012-11-17", mp_id: mp-23, spacegroup: 225}
+  - {element: Ni, compound: "Lithium nickel oxide", formula: LiNiO2, family: oxide, record_id: 4a61d220-746a-4dd1-b103-53e2593f9e0d, instrument: BL14B2_XAFS, measured: "2019-11-29", mp_id: mp-25411, spacegroup: 166}
+  - {element: Ni, compound: "Nickel(II) oxide", formula: NiO, family: oxide, record_id: 9f839f06-2b05-4c0d-91e9-59779b8cadea, instrument: BL14B2_XAFS, measured: "2013-11-26", mp_id: mp-19009, spacegroup: 225}
+  - {element: Ni, compound: "Nickel titanate", formula: NiO3Ti, family: titanate, record_id: f63f9a09-4bab-47f0-81c8-5fa5009b6ef2, instrument: BL14B2_XAFS, measured: "2012-11-17", mp_id: mp-18732, spacegroup: 148}
+  - {element: Ni, compound: "Nickel(II) hydroxide", formula: H2NiO2, family: hydroxide, record_id: c0c7622e-5037-495b-95d5-6fb4da7c7709, instrument: BL14B2_XAFS, measured: "2013-11-26", mp_id: mp-27912, spacegroup: 164}
+  - {element: Ni, compound: "Nickel sulfate, anhydrous", formula: NiO4S, family: oxysalt, record_id: b715e4b0-485b-4f11-b7d1-81b06ebff576, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-18749, spacegroup: 63}
+  - {element: Ni, compound: "Nickel tungstate", formula: NiO4W, family: oxysalt, record_id: b01e4c46-d138-42c0-a5db-23dcfa604189, instrument: BL14B2_XAFS, measured: "2013-11-26", mp_id: mp-21179, spacegroup: 13}
+  - {element: Ni, compound: "Nickel bromaide, anhydrous", formula: Br2Ni, family: halide, record_id: 1be9469f-c767-4a56-bc11-00f1675c1dc4, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-27637, spacegroup: 166}
+  - {element: Ni, compound: "Nickel chloraide, anhydrous", formula: Cl2Ni, family: halide, record_id: 25dd958d-c83d-4a00-ab1d-3adac91c42f1, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-27396, spacegroup: 166}
+  - {element: Ni, compound: "Nickel fluoride, anhydrous", formula: F2Ni, family: halide, record_id: e0dc3d7d-d175-4e83-b5d2-0f50a4e0a7c2, instrument: BL14B2_XAFS, measured: "2013-11-26", mp_id: mp-559798, spacegroup: 136}
+  - {element: Ni, compound: "Nickel iodide, anhydrous", formula: I2Ni, family: halide, record_id: ced57bc0-8230-4d45-a4b7-26154a73149d, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-27638, spacegroup: 166}
+  - {element: Ni, compound: "Potassium hexafluoronickelate(IV)", formula: F6K2Ni, family: halide, record_id: f19abf2b-81e0-4091-8398-93e43012225a, instrument: BL14B2_XAFS, measured: "2020-10-20", mp_id: mp-605034, spacegroup: 225}
+  - {element: Ni, compound: "Nickel chloraide hexahydrate", formula: Cl2H12NiO6, family: hydrate, record_id: 4d644aa7-299e-44ec-b859-33db153f3acb, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-24231, spacegroup: 12}
+  - {element: Ni, compound: "Nickel nitrate hexahydrate", formula: H12N2NiO12, family: hydrate, record_id: 419d7a09-4a19-4aca-be3b-f0db05233566, instrument: BL14B2_XAFS, measured: "2014-06-16", mp_id: mp-1194565, spacegroup: 2}
+  - {element: Ni, compound: "Nickel sulfate hexahydrate", formula: H12NiO10S, family: hydrate, record_id: 568d727d-67b9-4bbf-81b9-725ae77c318d, instrument: BL14B2_XAFS, measured: "2013-11-26", mp_id: mp-559054, spacegroup: 92}
+  - {element: Ni, compound: "Molybdenum nickel phosphide", formula: MoNiP, family: phosphide, record_id: 3d7a60e8-2eaa-4724-858b-2242b9844fef, instrument: Unspecified, measured: "2007-06-23", mp_id: mp-7632, spacegroup: 189}
+  - {element: Ni, compound: "Nickel phosphide", formula: Ni2P, family: phosphide, record_id: dbb01606-a625-4dd9-9ec4-1ec27069da74, instrument: Unspecified, measured: "2011-05-27", mp_id: mp-21167, spacegroup: 189}
+  - {element: Cu, compound: "Copper", formula: Cu, family: metal, record_id: d15c09bc-4119-4a70-96d3-a78756fd4199, instrument: BL14B2_XAFS, measured: "2012-06-12", mp_id: mp-30, spacegroup: 225}
+  - {element: Cu, compound: "Copper(I) oxide", formula: Cu2O, family: oxide, record_id: 8138b047-faaa-403e-9a3f-0a82cd232495, instrument: BL14B2_XAFS, measured: "2012-06-12", mp_id: mp-361, spacegroup: 224}
+  - {element: Cu, compound: "Copper(II) oxide", formula: CuO, family: oxide, record_id: ff17e3fd-7857-405e-82e1-04131f299077, instrument: BL14B2_XAFS, measured: "2012-06-12", mp_id: mp-704645, spacegroup: 15}
+  - {element: Cu, compound: "Copper(I) chloride, anhydrous", formula: ClCu, family: halide, record_id: f0838c4b-7b76-42be-aaf1-93b3b3317614, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-22914, spacegroup: 216}
+  - {element: Cu, compound: "Copper(I) iodide, anhydrous", formula: CuI, family: halide, record_id: 0886f7a6-c6ba-4b71-93fe-f8137d21449a, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-22895, spacegroup: 216}
+  - {element: Cu, compound: "Copper(II) chloride, anhydrous", formula: Cl2Cu, family: halide, record_id: 745ae987-c6e4-4a1d-9b05-d1a8fcd7e311, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-30999, spacegroup: 12}
+  - {element: Cu, compound: "Copper(II) bromide, anhydrous", formula: Br2Cu, family: halide, record_id: 14f8337d-bdc2-4114-98f2-7e0c76f38872, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-2360071, spacegroup: 12}
+  - {element: Cu, compound: "Copper(II) chloride dihydrate", formula: Cl2CuH4O2, family: hydrate, record_id: 0e332863-2995-4596-ad44-08663c65ca04, instrument: BL14B2_XAFS, measured: "2020-04-03", mp_id: mp-23875, spacegroup: 53}
+  - {element: Cu, compound: "Copper(II) fluoride dihydrate", formula: CuF2H4O2, family: hydrate, record_id: e923f409-78fd-4025-bb5d-236520696d31, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-632759, spacegroup: 12}
+  - {element: Cu, compound: "Copper(II) sulfate, anhydrous", formula: CuO4S, family: oxysalt, record_id: e6999e04-e3f2-4efc-b5f7-5372df8ce05b, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-20525, spacegroup: 62}
+  - {element: Cu, compound: "Copper(II) sulfate pentahydrate", formula: CuH10O9S, family: hydrate, record_id: 65ebb519-dcd0-4f74-9160-b308395be23d, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-1196039, spacegroup: 2}
+  - {element: Cu, compound: "Copper(II) hydroxide", formula: CuH2O2, family: hydroxide, record_id: 4aed0bbc-509d-48d0-97a9-7946cfd42ee1, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-505105, spacegroup: 36}
+  - {element: Cu, compound: "Copper nitride", formula: Cu3N, family: nitride, record_id: c997c935-f42c-4b6a-a7b9-2561f7408682, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-1933, spacegroup: 221}
+  - {element: Cu, compound: "Copper tungstate", formula: CuO4W, family: oxysalt, record_id: 42ab2d4e-da57-40a6-8fd2-29f9e7bcc794, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-22773, spacegroup: 2}
+  - {element: Cu, compound: "Copper molybdate", formula: CuMoO4, family: oxysalt, record_id: e825070d-b879-42de-b954-ab6686d61280, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-619545, spacegroup: 2}
+  - {element: Cu, compound: "Copper(II) chromite", formula: Cr2CuO4, family: oxide, record_id: 1d964d82-72c9-4eb5-89cf-beb53fea9da9, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-504573, spacegroup: 227}
+  - {element: Cu, compound: "Copper(II) selenide", formula: CuSe, family: chalcogenide, record_id: 62b57662-c3e7-4f97-ace6-3162bac235ae, instrument: BL14B2_XAFS, measured: "2014-06-25", mp_id: mp-488, spacegroup: 194}

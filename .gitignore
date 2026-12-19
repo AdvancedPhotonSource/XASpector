@@ -1,0 +1,8 @@
+.pixi/
+__pycache__/
+*.egg-info/
+/weights/
+/data/
+/outputs/
+paper/build/
+ops/
