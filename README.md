@@ -8,7 +8,7 @@ the paper's numbers, figures and tables; the trained weights and the paper's sou
 
 > X. Yin, N. Andrejevic, J. Huang, S. Kelly and M. Cherukara, *What Do Foundation Potentials Know About XANES and
 > EXAFS?*
-> arXiv:XXXX.XXXXX, https://arxiv.org/abs/XXXX.XXXXX
+> arXiv:2612.32636, https://arxiv.org/abs/2612.32636
 
 | Release | Where |
 |---|---|

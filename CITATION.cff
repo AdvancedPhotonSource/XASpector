@@ -36,3 +36,10 @@ preferred-citation:
     - family-names: Cherukara
       given-names: Mathew
   status: preprint
+  year: 2026
+  month: 12
+  url: "https://arxiv.org/abs/2612.32636"
+  identifiers:
+    - type: doi
+      value: 10.48550/arXiv.2612.32636
+      description: arXiv preprint

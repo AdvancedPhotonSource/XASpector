@@ -74,4 +74,6 @@ the one with the lowest mean validation error. Two of the paper's readouts witho
 
 ## Licence and citation
 
-The weights are released under the code's BSD licence (LICENSE.txt). See CITATION.cff.
+The weights are released under the code's BSD licence (LICENSE.txt). Please cite the paper (CITATION.cff): X. Yin,
+N. Andrejevic, J. Huang, S. Kelly and M. Cherukara, *What Do Foundation Potentials Know About XANES and EXAFS?*,
+[arXiv:2612.32636](https://arxiv.org/abs/2612.32636).
